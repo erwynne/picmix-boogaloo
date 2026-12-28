@@ -6,9 +6,11 @@
 
 This is a tampermonkey userscript that adds new features to PicMix original maker.
 It is a continuation of picTweax by the late leafsoup, who seems to have disappeared. I liked it so I kept working on it
-I am mostly too sick to keep working on it, so it will remain mostly as-is except some chunk updates here and there, but feature requests are welcome as are PRs
+I am mostly too sick to keep working on it, so it will remain mostly as-is except some chunk updates here and there, but feature requests and fix requests are welcome as are PRs and I will do my best to read them and add them.
+This is also my first userscript so it may be a little unoptimized or not use best methods as I have no idea what best methods are, I am self-taught. Please feel free to call it as you see it.
 
-There is **NO GIF EXPORTER.** There is a rumor that the original picTweax was C&D for this which I cannot confirm. But to avoid that, the potentially offending exporter was removed. You can export save or data but this is NOT IN GIF FORMAT OR PNG and LINKS ARE SCRAMBLED. Don't worry, import can read them.
+### There is **NO GIF EXPORTER.** 
+There is a rumor that the original picTweax was C&D for this which I cannot confirm. But to avoid that, the potentially offending exporter was removed. You can export save or data but this is NOT IN GIF FORMAT OR PNG and LINKS ARE SCRAMBLED. Don't worry, import can read the scrambled links.
 
 If PicMix ever asks me to take this down, I will. And if they want to take inspiration from my code, go for it.
 
@@ -24,8 +26,8 @@ If PicMix ever asks me to take this down, I will. And if they want to take inspi
 - Keep your Tampermonkey window open too
 - Drag the script right into the Tampermonkey window and drop it.
 - Press Overwrite or Install, whichever comes up and adds it (mines Overwrite)
-- Top of Tampermonkey will say 'Operation Completed Successfully'
-- Now go to PicMix and enjoy
+- The top of Tampermonkey will say 'Operation Completed Successfully'
+- Go to PicMix and enjoy!
 
 ## Features of bOOgalOO:
 - **Local Favorites**. A drawer you can pop out in the maker that shows favorites that are private to you. The actual image or gif is NOT kept by you but a scrambled link that is unscrambled by bOOgalOO. My suggestion to move Favorites to Local Favorites is open Favorites in the maker with Local Favorites on the side, star things there into Local Favorites, in a new tab go to your Favorites in PicMix itself and unfavorite them there to move them completely from one to the other.
